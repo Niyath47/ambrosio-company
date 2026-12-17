@@ -1,0 +1,113 @@
+# Ambrosio Company S.L. — research notes
+
+Source link given by user: https://share.google/Nkq1wXVYMxCrvxCEV
+That resolves to the Google listing "Ambrosio Company S.L, Alfafar".
+Browser (in-app Google/Maps) worked; websearch tool returned HTTP 402, so all
+findings below come from pages opened/verified in the browser + DatosCif.
+
+## Verified facts (used on the site)
+
+- Trading name: **Ambrosio Company S.L.**
+- Legal name: **Montajes Eléctricos Ambrosio & Company S.L.** (Sociedad Limitada)
+- CIF/NIF: **B97855258** — Empresite, eInforma, Iberinform, DatosCif all agree
+- Founded: **2 February 2007** (Empresite / eInforma)
+- Category: electrical installation service (Google), "Electricidad: instalaciones" (Páginas Amarillas)
+- CNAE reported by Cinco Días: 4321 (electrical installation)
+- Phone: **+34 625 34 54 40** (Google, Páginas Amarillas, elelectricista.com.es)
+- Customer-facing address (Google + Páginas Amarillas):
+  **C/ del Mestre Serrano, 9 (Bajo), 46910 Alfafar, Valencia**
+  Geo: 39.4206036, -0.3903092 · Plus code CJC5+6V Alfafar
+- Google rating: **5.0, 2 reviews**
+  - Felix Gomez (7 years ago): «Buen profesional y mejor persona. Lo conozco
+    muchos años y es totalmente recomendable.»
+  - V Lliri (5 years ago): «Muy buen electricista» — positives listed:
+    Responsiveness / Punctuality / Quality (Capacidad de respuesta, Puntualidad, Calidad…)
+- Hours (Páginas Amarillas snippet): Fri 08:00–14:00 and 15:00–18:00 →
+  site shows Mon–Fri that pattern. **Confirm with the business.**
+- Payment: accepts credit cards (Páginas Amarillas snippet).
+- Instagram: **@ambroscompany** — 449 followers, 46 posts (opened in browser).
+  Posts seen: concert stage work, group posts. No bio text was visible.
+  Site links to it; follower count deliberately not used as a selling stat.
+- Google profile gaps (Pitch opportunity): no website ("Add website"),
+  no business hours ("Add hours"), unclaimed ("Claim this business"), 2 photos.
+
+## Registry history (DatosCif, from BORME)
+
+- Registro Mercantil de Valencia: S 8, H V 119722, I/A 3
+- 06/09/2010: annual accounts deposited for 2008.
+- **15/12/2026 (BORME-A-2026-238-46): change of registered office** to
+  C/ Literato Azorín 1 Bajo, 46910 **Benetússer** (Valencia).
+- **15/12/2026: change of corporate purpose** to:
+  1. Repair, conservation and electrical maintenance; installation, assembly
+     and manufacture of electrical systems.
+  2. Rental and assembly of sound and lighting. Event organisation.
+  3. Assembly, repair and maintenance of all kinds of electrical and
+     telecommunications installations (text truncated in DatosCif).
+- Older registered addresses in directories: Plaça Pl. l'Horteta 3, 46290
+  Alcàsser (Cinco Días / Iberinform / Expansión, "unknown size, employees unknown").
+- Site footer shows both: Alfafar local + Benetússer registered office.
+
+## Used on site as service offer (from corporate purpose / listings)
+
+- Electrical installation, assembly and manufacture of electrical systems
+- Repair, conservation and maintenance (electricidad)
+- LED lighting (tiras LED en cortineros seen on related Facebook posts)
+- Telecommunications installation/maintenance (purpose bullet 3)
+- Sound & lighting rental/assembly + event organisation (purpose bullet 2)
+
+## NOT verified — excluded or flagged
+
+- **"Quality Electric Services" on Facebook** (82 followers, domótica/eficiencia
+  energética, Valencia): an "Ambrosio Company" account appears on its posts, but
+  ownership by Ambrosio Company S.L. could not be confirmed. **Not claimed on the site.**
+- Personal Facebook profile facebook.com/ambrosio.company ("Worked at
+  ambrosio&company s.l", lives in Valencia): not used (personal profile).
+- munincloud.com snippet: "Total Licitado (PLACSP) 0,00 €, Subvenciones 7.000 €" —
+  unverified aggregator, excluded.
+- No email address found anywhere. **None invented** — contact is phone/WhatsApp form.
+- WhatsApp presence on +34 625 34 54 40 not independently verified; the contact
+  form hands off to wa.me with that number. **Confirm the number has WhatsApp.**
+- "24-hour urgent" wording on elelectricista.com.es is that directory's generic
+  category text, not a claim by the business. Not used.
+- No employee count, certifications, boletines/CIE, or client names found. None claimed.
+
+## Confirm with the business before going live (pitch checklist)
+
+1. Opening hours Mon–Fri 08:00–14:00 / 15:00–18:00 — correct? Saturdays?
+2. WhatsApp active on 625 34 54 40?
+3. Services list: cuadros/protecciones, mecanismos, LED — all offered?
+4. Events: rental + assembly + event organisation — sizes/types they cover?
+5. Service area towns listed (l'Horta Sud) — actual coverage?
+6. Budget-before-start promise in "Así trabajamos" — acceptable wording?
+7. Replace the AI-generated illustrative images with their own job photos when available.
+8. Google profile: claim it, add this website, add the hours above.
+
+## Photo credits
+
+Updated 2026-12-17: Unsplash stock replaced with Gemini-generated images
+(generated by the user, bottom 7% cropped to remove the Gemini sparkle,
+converted to JPG q90). Mapping: hero ← de0.png (electrician at consumer
+unit), led ← de0 (1).png (LED cove living room), eventos ← de0 (2).png
+(outdoor stage setup), instalacion ← de0 (3).png (ladder spotlight —
+currently unused on the site, kept in public/images/ambrosio/), panel ←
+de0 (4).png (breaker close-up). Footer now reads "Imágenes ilustrativas
+generadas con IA."
+
+Original Unsplash downloads were:
+
+- hero.jpg — photo-1665242043190-0ef29390d289 (installer on ladder, warm interior)
+- panel.jpg — photo-1635335874521-7987db781153 (breaker panel close-up)
+- led.jpg — photo-1680209667207-cae0f6cd8fa9 (living room, LED cove lighting)
+- eventos.jpg — photo-1670028514318-0ac718c0590d (stage lighting rig)
+
+Rejected candidates (looked wrong for a domestic electrician): utility-pole and
+high-voltage tower shots (photo-1759542877886-39d81e8f2eee,
+photo-1555963966-b7ae5404b6ed).
+
+## Build
+
+```bash
+npm install
+npm run dev      # vite
+npm run build    # tsc && vite build -> dist/
+```
